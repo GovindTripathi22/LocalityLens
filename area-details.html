@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>LocalityLens - Rathi Nagar, Amravati, Maharashtra</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#169a9c",
+                        "primary-gold": "#E5B80B",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#112021",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                        heading: ["Tiro Devanagari Hindi", "serif"],
+                    },
+                    borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+                },
+            },
+        };
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#1c2626] dark:text-[#f6f8f8]">
+    <div class="relative flex min-h-screen w-full flex-col">
+        <header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-black/10 bg-background-light/80 px-4 py-3 backdrop-blur-sm dark:border-white/10 dark:bg-background-dark/80 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-6">
+                <a class="flex items-center gap-2 text-xl font-bold" href="./index.html">
+                    <span class="material-symbols-outlined text-primary text-3xl"> location_on </span>
+                    <h1 class="text-[#1c2626] dark:text-[#f6f8f8]">LocalityLens</h1>
+                </a>
+                <nav class="hidden items-center gap-6 text-sm font-medium lg:flex">
+                    <a class="text-[#1c2626] hover:text-primary dark:text-[#f6f8f8] dark:hover:text-primary" href="#">Explore</a>
+                    <a class="text-[#1c2626] hover:text-primary dark:text-[#f6f8f8] dark:hover:text-primary" href="./dashboard.html">My Neighborhoods</a>
+                    <a class="text-[#1c2626] hover:text-primary dark:text-[#f6f8f8] dark:hover:text-primary" href="#">About</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-2">
+                <label class="relative hidden sm:block">
+                    <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-xl text-black/40 dark:text-white/40" style="font-variation-settings: 'FILL' 0;"> search </span>
+                    <input class="h-10 w-48 rounded-lg border-black/10 bg-black/5 pl-10 pr-4 text-sm placeholder:text-black/40 dark:border-white/10 dark:bg-white/5 dark:placeholder:text-white/40 xl:w-64" placeholder="Search for a neighborhood..." value="" />
+                </label>
+                <a href="./dashboard.html">
+                    <button class="size-10 rounded-full bg-cover bg-center" style='background-image: url("https://randomuser.me/api/portraits/men/14.jpg");'></button>
+                </a>
+            </div>
+        </header>
+        <main class="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 lg:px-8">
+            <div class="mx-auto max-w-4xl">
+                <div class="mb-8">
+                    <div class="relative h-80 w-full overflow-hidden rounded-xl bg-cover bg-center" style='background-image: linear-gradient(to top, rgba(0,0,0,0.6), transparent 40%), url("https://images.unsplash.com/photo-1618225091278-453ab495f579?q=80&w=1964&auto=format&fit=crop");'>
+                        <div class="absolute bottom-0 left-0 p-6 text-white">
+                            <h2 class="font-heading text-4xl font-bold sm:text-5xl">Rathi Nagar, Amravati</h2>
+                            <p class="mt-2 text-lg font-medium text-white/90">A peaceful and well-connected locality in Maharashtra.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+                    <div class="space-y-10 lg:col-span-2">
+                        <section>
+                            <h3 class="font-heading mb-4 text-2xl font-bold text-[#1c2626] dark:text-[#f6f8f8]">Detailed Scorecards</h3>
+                            <div class="grid grid-cols-1 gap-x-6 gap-y-4 rounded-lg border border-black/10 bg-white p-6 dark:border-white/10 dark:bg-black/20 sm:grid-cols-2">
+                                <div class="space-y-1">
+                                    <div class="flex justify-between text-sm">
+                                        <span class="font-medium text-black/70 dark:text-white/70">Public Transport</span>
+                                        <span class="font-semibold text-[#1c2626] dark:text-[#f6f8f8]">8.8<span class="text-xs text-black/50 dark:text-white/50">/10</span></span>
+                                    </div>
+                                    <div class="h-2 rounded-full bg-black/10 dark:bg-white/10">
+                                        <div class="h-2 rounded-full bg-primary" style="width: 88%"></div>
+                                    </div>
+                                </div>
+                                <div class="space-y-1">
+                                    <div class="flex justify-between text-sm">
+                                        <span class="font-medium text-black/70 dark:text-white/70">Daily Needs Access</span>
+                                        <span class="font-semibold text-[#1c2626] dark:text-[#f6f8f8]">9.5<span class="text-xs text-black/50 dark:text-white/50">/10</span></span>
+                                    </div>
+                                    <div class="h-2 rounded-full bg-black/10 dark:bg-white/10">
+                                        <div class="h-2 rounded-full bg-primary" style="width: 95%"></div>
+                                    </div>
+                                </div>
+                                <div class="space-y-1">
+                                    <div class="flex justify-between text-sm">
+                                        <span class="font-medium text-black/70 dark:text-white/70">School Proximity</span>
+                                        <span class="font-semibold text-[#1c2626] dark:text-[#f6f8f8]">7.5<span class="text-xs text-black/50 dark:text-white/50">/10</span></span>
+                                    </div>
+                                    <div class="h-2 rounded-full bg-black/10 dark:bg-white/10">
+                                        <div class="h-2 rounded-full bg-primary" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                                <div class="space-y-1">
+                                    <div class="flex justify-between text-sm">
+                                        <span class="font-medium text-black/70 dark:text-white/70">Water/Power Reliability</span>
+                                        <span class="font-semibold text-[#1c2626] dark:text-[#f6f8f8]">8.2<span class="text-xs text-black/50 dark:text-white/50">/10</span></span>
+                                    </div>
+                                    <div class="h-2 rounded-full bg-black/10 dark:bg-white/10">
+                                        <div class="h-2 rounded-full bg-primary" style="width: 82%"></div>
+                                    </div>
+                                </div>
+                                <div class="space-y-1">
+                                    <div class="flex justify-between text-sm">
+                                        <span class="font-medium text-black/70 dark:text-white/70">Safety</span>
+                                        <span class="font-semibold text-[#1c2626] dark:text-[#f6f8f8]">8.0<span class="text-xs text-black/50 dark:text-white/50">/10</span></span>
+                                    </div>
+                                    <div class="h-2 rounded-full bg-black/10 dark:bg-white/10">
+                                        <div class="h-2 rounded-full bg-primary" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section>
+                            <h3 class="font-heading mb-4 text-2xl font-bold text-[#1c2626] dark:text-[#f6f8f8]">Resident Reviews</h3>
+                            <div class="space-y-6">
+                                <div class="rounded-lg border border-black/10 p-4 dark:border-white/10 bg-white dark:bg-black/10">
+                                    <div class="mb-3 flex items-center gap-3">
+                                        <div class="size-10 rounded-full bg-cover bg-center" style='background-image: url("https://randomuser.me/api/portraits/men/32.jpg")'></div>
+                                        <div>
+                                            <p class="font-semibold text-[#1c2626] dark:text-[#f6f8f8]">Swaraj Chandurkar</p>
+                                            <p class="text-sm text-black/60 dark:text-white/60">2 months ago</p>
+                                        </div>
+                                    </div>
+                                    <p class="text-sm leading-relaxed text-black/80 dark:text-white/80">Rathi Nagar is a fantastic place to call home. The roads are well-maintained and clean, a rare find! It feels safe and secure for my family. We have good schools and markets nearby, making daily life very convenient.</p>
+                                </div>
+                                <div class="rounded-lg border border-black/10 p-4 dark:border-white/10 bg-white dark:bg-black/10">
+                                    <div class="mb-3 flex items-center gap-3">
+                                        <div class="size-10 rounded-full bg-cover bg-center" style='background-image: url("https://randomuser.me/api/portraits/men/45.jpg")'></div>
+                                        <div>
+                                            <p class="font-semibold text-[#1c2626] dark:text-[#f6f8f8]">Vansh Jaiswal</p>
+                                            <p class="text-sm text-black/60 dark:text-white/60">3 months ago</p>
+                                        </div>
+                                    </div>
+                                    <p class="text-sm leading-relaxed text-black/80 dark:text-white/80">I've lived in Rathi Nagar for over a year. It's a peaceful locality, good for families. The water supply is consistent which is a big relief. Sometimes, public transport can be a bit crowded, but overall, it's a very livable neighborhood.</p>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                    <aside class="space-y-8 lg:col-span-1">
+                        <div class="rounded-xl border border-black/10 bg-white p-6 dark:border-white/10 dark:bg-black/20">
+                            <h3 class="font-heading mb-4 text-lg font-bold">Overall Score</h3>
+                            <div class="flex items-center justify-center">
+                                <span class="text-5xl font-bold text-primary">8.4</span><span class="mt-2 text-xl text-black/50 dark:text-white/50">/10</span>
+                            </div>
+                            <p class="mt-2 text-center text-sm text-black/60 dark:text-white/60">Based on 412 verified resident reviews</p>
+                            <button class="mt-6 w-full rounded-lg bg-primary py-2.5 text-sm font-bold text-white transition-opacity hover:opacity-90">Save Neighborhood</button>
+                        </div>
+                        <div class="rounded-xl border border-black/10 bg-white p-6 dark:border-white/10 dark:bg-black/20">
+                            <h3 class="font-heading mb-4 text-lg font-bold">Demographics & Lifestyle</h3>
+                            <ul class="space-y-3 text-sm">
+                                <li class="flex justify-between"><span class="text-black/60 dark:text-white/60">Population Density:</span> <span class="font-medium">Medium</span></li>
+                                <li class="flex justify-between"><span class="text-black/60 dark:text-white/60">Primary Language:</span> <span class="font-medium">Marathi, Hindi</span></li>
+                                <li class="flex justify-between"><span class="text-black/60 dark:text-white/60">Lifestyle:</span> <span class="font-medium">Family Oriented</span></li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </main>
+        <footer class="mt-16 border-t border-black/10 bg-background-light py-8 text-center text-sm text-black/60 dark:border-white/10 dark:bg-black/20 dark:text-white/60">
+            <p>© 2024 LocalityLens. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html> 
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>LocalityLens - Rathi Nagar, Amravati</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <style> .material-symbols-outlined { font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24; } </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#1c2626] dark:text-[#f6f8f8]">
+    <div class="relative flex min-h-screen w-full flex-col">
+        <header class="sticky top-0 z-50 ...">
+            </header>
+        <main class="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 lg:px-8">
+            <div class="mx-auto max-w-4xl">
+                <div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+                    <div class="space-y-10 lg:col-span-2">
+                        </div>
+                    <aside class="space-y-8 lg:col-span-1">
+                        <div class="rounded-xl border border-black/10 bg-white p-6 dark:border-white/10 dark:bg-black/20">
+                            <h3 class="font-heading mb-4 text-lg font-bold">Overall Score</h3>
+                            <div class="mt-6 flex gap-2">
+                                <button class="w-full rounded-lg bg-primary py-2.5 text-sm font-bold text-white transition-opacity hover:opacity-90">Save</button>
+                                <a href="./compare.html" class="w-full">
+                                    <button class="w-full rounded-lg border border-primary py-2.5 text-sm font-bold text-primary transition-colors hover:bg-primary/10">Compare</button>
+                                </a>
+                            </div>
+                        </div>
+                        </aside>
+                </div>
+            </div>
+        </main>
+        <footer class="mt-16 ...">
+            </footer>
+    </div>
+</body>
+</html>
